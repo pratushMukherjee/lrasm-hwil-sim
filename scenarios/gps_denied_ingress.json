@@ -1,0 +1,31 @@
+{
+    "name": "gps_denied_ingress",
+    "seed": 303,
+    "duration_s": 60.0,
+    "dt_s": 0.01,
+    "missile": {
+        "position": [0.0, 0.0, -150.0],
+        "velocity": [250.0, 0.0, 0.0],
+        "angular_velocity": [0.0, 0.0, 0.0],
+        "thrust_accel": [0.0, 0.0, 0.0]
+    },
+    "targets": [
+        {
+            "name": "ddg_target",
+            "class": "destroyer",
+            "position": [15000.0, -500.0, 0.0],
+            "velocity": [-5.0, 2.0, 0.0],
+            "heading_rad": 2.88
+        }
+    ],
+    "chaff": [],
+    "flares": [],
+    "jammers": [],
+    "gps_denial": [
+        { "t_s_on": 15.0, "t_s_off": 45.0 }
+    ],
+    "sensors": {
+        "gps_sigma_h_m": 3.0,
+        "gps_sigma_v_m": 5.0
+    }
+}

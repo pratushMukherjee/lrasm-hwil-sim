@@ -1,0 +1,35 @@
+{
+    "name": "baseline_ship_transit",
+    "seed": 42,
+    "duration_s": 60.0,
+    "dt_s": 0.01,
+    "missile": {
+        "position": [0.0, 0.0, -100.0],
+        "velocity": [250.0, 0.0, 0.0],
+        "angular_velocity": [0.0, 0.0, 0.0],
+        "thrust_accel": [0.0, 0.0, 0.0]
+    },
+    "targets": [
+        {
+            "name": "ddg_target",
+            "class": "destroyer",
+            "position": [15000.0, 200.0, 0.0],
+            "velocity": [-6.0, 3.0, 0.0],
+            "heading_rad": 3.04
+        }
+    ],
+    "chaff": [],
+    "flares": [],
+    "jammers": [],
+    "gps_denial": [],
+    "sensors": {
+        "rf_pt_w": 2500.0,
+        "rf_theta3db_rad": 0.0523599,
+        "rf_n0": 1.0e-18,
+        "ir_fov_rad": 0.1745,
+        "gps_sigma_h_m": 3.0,
+        "gps_sigma_v_m": 5.0
+    },
+    "expected_miss_m": 25.0,
+    "miss_tolerance_m": 25.0
+}
